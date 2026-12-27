@@ -5,13 +5,12 @@
 <meta name="description" content="Victor Okoye builds AI and automation systems for shops in Lagos that sell on WhatsApp.">
 <link rel="canonical" href="https://kvngkc.github.io/">
 <link rel="icon" type="image/svg+xml" href="/favicon.svg"><link rel="apple-touch-icon" href="/logo.png">
-<meta name="theme-color" content="#25573a">
+<meta name="theme-color" content="#f6fbf7">
 <meta property="og:type" content="website"><meta property="og:url" content="https://kvngkc.github.io/"><meta property="og:title" content="Victor Okoye, AI Automation Specialist"><meta property="og:description" content="I learn how a business runs, then build the AI tools that run it. For shops in Lagos that sell on WhatsApp."><meta property="og:image" content="https://kvngkc.github.io/share.png"><meta name="twitter:card" content="summary_large_image">
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Archivo:wdth,wght@100..125,400..800&display=swap">
 <style>
-:root{color-scheme:light dark;--bg:light-dark(#eff6f1,#0f1a14);--ink:light-dark(#15231c,#f1f5f3);--soft:light-dark(#47594f,#a9beb2);--line:light-dark(#cbdcd1,#2a3d32);--mist:light-dark(#dce9e0,#1b2c23);--pale:light-dark(#e6f0e9,#15231c);--deep:#25573a;--deep2:#1b4630;--night:#15231c;--on:#fff;--onsoft:#cfe0d6;--stuck:#b9560a;--ok:#2f6b45;--glow:#e3bb3c;--cta:light-dark(#2f6b45,#3a7a50)}
-::selection{background:#e3bb3c;color:#15231c}
-:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+:root{color-scheme:light;--bg:#f6fbf7;--ink:#1b4a30;--soft:#3f6650;--line:#cfe2d6;--mist:#e7f3ea;--pale:#eef7f0;--deep:#25573a;--stuck:#b9560a;--ok:#2f6b45;--glow:#c9a227;--cta:#25573a}
+::selection{background:#e3bb3c;color:#1b4a30}
 *{box-sizing:border-box;min-width:0}
 html{scroll-behavior:smooth;scroll-padding-top:84px}
 body{margin:0;background:var(--bg);color:var(--ink);font:400 17px/1.55 Archivo,"Helvetica Neue",Arial,sans-serif;-webkit-font-smoothing:antialiased;overflow-x:clip}
@@ -25,27 +24,26 @@ a:focus-visible,button:focus-visible{outline:3px solid var(--glow);outline-offse
 button{font:inherit;color:inherit;cursor:pointer}
 .w{max-width:1200px;margin:auto;padding:0 20px}
 .soft{color:var(--soft)}
-header.bar{position:sticky;top:0;z-index:9;background:var(--deep);color:#fff}
+header.bar{position:sticky;top:0;z-index:9;background:var(--bg);border-bottom:1px solid var(--line)}
 .bar .w{display:flex;align-items:center;justify-content:space-between;height:66px}
 .bar b{font-stretch:116%;font-weight:700;font-size:18px;letter-spacing:-.02em}
 .bar b{display:flex;align-items:center;gap:8px}.mark{width:30px;height:30px}
 .btn{display:inline-flex;align-items:center;justify-content:center;gap:10px;min-height:56px;padding:0 26px;border-radius:99px;background:var(--cta);color:#fff;font-weight:600;text-decoration:none;transition:background .2s,transform .2s}
-.btn:hover{background:#25573a}.btn.lt:hover{background:#e3ece7}.btn:active{transform:scale(.98)}
+.btn:hover{background:#1b4630}.btn:active{transform:scale(.98)}
 .btn svg{width:21px;height:21px;flex:none;fill:currentColor}
 .btn.sm{min-height:44px;padding:0 18px;font-size:16px}
-.btn.lt{background:#fff;color:#15231c}
-.top{background:var(--deep);color:#fff;overflow:hidden;overflow:clip}
+.top{overflow:hidden;overflow:clip}
 .hero{display:grid;gap:44px;padding-top:36px}
-.hero p.in{max-width:520px;font-size:19px;margin:20px 0 28px;color:var(--onsoft)}
+.hero p.in{max-width:520px;font-size:19px;margin:20px 0 28px;color:var(--soft)}
 .stage{position:relative;isolation:isolate;display:flex;flex-direction:column;align-items:center}
 .rings{position:absolute;z-index:-1;left:50%;top:-30px;width:900px;transform:translateX(-50%);fill:none;stroke-width:1.5}
-.tabs{display:flex;background:var(--deep2);border-radius:99px;padding:4px;margin-bottom:26px}
-.tabs button{border:0;background:none;min-height:44px;padding:0 18px;border-radius:99px;font-weight:500;font-size:16px;color:#dbe9e1}
-.tabs [aria-pressed=true]{background:#fff;color:#15231c}
-.ph{width:100%;max-width:324px;height:470px;background:#fff;color:#15231c;border:9px solid #0d1812;border-bottom:0;border-radius:44px 44px 0 0;overflow:hidden;position:relative}
+.tabs{display:flex;background:#dcebe1;border-radius:99px;padding:4px;margin-bottom:26px}
+.tabs button{border:0;background:none;min-height:44px;padding:0 18px;border-radius:99px;font-weight:500;font-size:16px;color:var(--ink)}
+.tabs [aria-pressed=true]{background:#fff}
+.ph{width:100%;max-width:324px;height:470px;background:#fff;color:#1b4a30;border:9px solid #0d1812;border-bottom:0;border-radius:44px 44px 0 0;overflow:hidden;position:relative}
 .scr{position:absolute;inset:0;padding:22px 16px 0;transition:opacity .45s,transform .6s cubic-bezier(.2,.8,.2,1)}
 .scr[hidden]{display:block;opacity:0;visibility:hidden;transform:translateY(26px);transition:opacity .25s,transform .25s,visibility 0s .25s}
-.scr h2{line-height:1.18;font-size:25px;color:#15231c}
+.scr h2{line-height:1.18;font-size:25px;color:#1b4a30}
 .chat{display:grid;grid-template-columns:42px 1fr auto;gap:11px;padding:10px 0;align-items:center;font-size:15px;line-height:1.3}
 .chat>i{width:42px;height:42px;border-radius:50%;background:#e3ece7;display:grid;place-items:center;font-style:normal;font-weight:600;color:#2f6b45}
 .chat span{display:block;color:#54675c;white-space:nowrap;overflow:hidden;text-overflow:ellipsis;font-size:14px}
@@ -68,25 +66,23 @@ section{padding:88px 0 0}
 .how{display:grid;gap:44px;margin-top:40px}
 .how p{margin-top:9px;color:var(--soft)}
 .pic{background:var(--mist);border-radius:22px;height:228px;display:grid;place-items:center;padding:20px;margin-bottom:20px;overflow:hidden}
-.how>:last-child .pic{background:#2f6b45}
-.paper{background:#fff;color:#15231c;border-radius:14px;width:100%;max-width:272px;padding:16px 18px;font-size:15px;line-height:1.4;box-shadow:0 14px 34px -18px #15231c59}
+.paper{background:#fff;color:#1b4a30;border-radius:14px;width:100%;max-width:272px;padding:16px 18px;font-size:15px;line-height:1.4;box-shadow:0 14px 34px -18px #25573a40}
 .tally{display:flex;justify-content:space-between;align-items:center;padding:8px 0}.tally+.tally{border-top:1px solid #dfe8e3}
 .tally svg{height:21px;stroke:#15231c;stroke-width:2.2;stroke-linecap:round;fill:none}.tally:last-child svg{stroke:var(--stuck)}
 .fld{border-bottom:1px solid #dfe8e3;padding:7px 0;display:flex;justify-content:space-between;gap:10px}.fld span{color:#54675c}.fld b{font-weight:600}
-.msg{background:#dff3e4;border-radius:16px 16px 4px 16px;padding:13px 15px;box-shadow:none}
-.send{margin:12px 0 0 auto;width:max-content;background:#fff;color:#25573a;border-radius:99px;font-weight:600;font-size:15px;padding:8px 20px}
-.price{background:var(--night);color:var(--on);border-radius:28px;padding:40px 24px;margin-top:56px;display:grid;gap:36px}
+.msg{background:#fff;border-radius:16px 16px 4px 16px;padding:13px 15px;box-shadow:none}
+.send{margin:12px 0 0 auto;width:max-content;background:#25573a;color:#fff;border-radius:99px;font-weight:600;font-size:15px;padding:8px 20px}
+.price{background:var(--mist);border-radius:28px;padding:40px 24px;margin-top:56px;display:grid;gap:36px}
 .price .n{font-size:clamp(50px,7.4vw,92px);line-height:1;font-weight:700;font-stretch:112%;letter-spacing:-.04em}
-.price p{color:var(--onsoft);margin-top:14px}
+.price p{color:var(--soft);margin-top:14px}
 .split{display:grid;grid-template-columns:1fr 1fr;gap:4px;margin:26px 0 28px;font-size:15px;line-height:1.4}
-.split div{border-top:6px solid var(--glow);padding-top:12px;color:var(--onsoft)}.split div+div{border-color:#8fc4a3}
-.split b{display:block;color:var(--on);font-size:20px;font-weight:600}
-dl{margin:0}dt{font-weight:600;font-size:18px}dd{margin:3px 0 0;color:var(--onsoft)}dd+dt{margin-top:20px}
+.split div{border-top:6px solid var(--glow);padding-top:12px;color:var(--soft)}.split div+div{border-color:#4c8a62}
+.split b{display:block;color:var(--ink);font-size:20px;font-weight:600}
+dl{margin:0}dt{font-weight:600;font-size:18px}dd{margin:3px 0 0;color:var(--soft)}dd+dt{margin-top:20px}
 .job{display:grid;gap:26px;margin-top:52px}
 .job p{margin-top:12px;color:var(--soft)}.job p a{color:var(--ink);font-weight:500}
 .shot{background:var(--mist);border-radius:28px;padding:34px 0 0;height:430px;overflow:hidden;display:flex;justify-content:center}
 .shot img{width:264px;height:auto;align-self:flex-start;border:8px solid #0d1812;border-radius:38px;display:block}
-.shot.d{background:var(--deep)}
 .day{background:var(--mist);border-radius:28px;padding:30px 24px}
 .day div{position:relative;padding:0 0 26px 30px}.day div:last-child{padding-bottom:0}
 .day div:before{content:"";position:absolute;left:1px;top:8px;width:11px;height:11px;border-radius:50%;background:var(--stuck)}
@@ -98,15 +94,15 @@ dl{margin:0}dt{font-weight:600;font-size:18px}dd{margin:3px 0 0;color:var(--onso
 .pane img{display:block;height:auto}
 .flow{flex-direction:column;align-items:center;gap:14px;padding:0 20px}.flow .msg{transform:translateX(-14px);border-radius:16px 16px 16px 4px;background:#fff}.flow .paper+.paper{transform:translateX(14px);padding:8px 18px}
 .tall{background:var(--mist);padding-top:30px}.tall img{width:250px;align-self:flex-start;border:8px solid #0d1812;border-radius:36px}
-.chart{background:var(--deep);color:#fff;flex-direction:column;justify-content:flex-end}.chart svg{width:100%;height:170px;display:block}.ar{fill:#8fc4a3;opacity:.28}.ln{fill:none;stroke:var(--glow);stroke-width:3;stroke-linejoin:round}
-.ends{order:-1;display:flex;justify-content:space-between;gap:12px;padding:24px 24px 0;margin-bottom:auto;font-size:15px;color:var(--onsoft)}.ends b{display:block;color:#fff;font-size:24px;letter-spacing:-.02em;line-height:1.2}.ends span+span{text-align:right}
-.covers{background:var(--night);gap:16px;padding:30px 20px 0}.covers img{width:178px;align-self:flex-start;border-radius:16px}.covers img+img{margin-top:34px}
+.chart{flex-direction:column;justify-content:flex-end}.chart svg{width:100%;height:170px;display:block}.ar{fill:#8fc4a3;opacity:.4}.ln{fill:none;stroke:var(--deep);stroke-width:3;stroke-linejoin:round}
+.ends{order:-1;display:flex;justify-content:space-between;gap:12px;padding:24px 24px 0;margin-bottom:auto;font-size:15px;color:var(--soft)}.ends b{display:block;color:var(--ink);font-size:24px;letter-spacing:-.02em;line-height:1.2}.ends span+span{text-align:right}
+.covers{gap:16px;padding:30px 20px 0}.covers img{width:178px;align-self:flex-start;border-radius:16px}.covers img+img{margin-top:34px}
 .index{margin-top:96px}.big{font-size:clamp(27px,3.2vw,38px)}
 .grp{margin-top:40px}h4{margin:0;font-size:20px;font-weight:600;letter-spacing:-.015em}
 .grp ul{list-style:none;margin:12px 0 0;padding:0}.grp li{border-top:1px solid var(--line);padding:18px 0;display:grid;gap:6px}
-.grp li b{font-weight:600;font-size:18px}.grp li p{color:var(--soft);margin-top:2px}.grp li a{display:inline-block;padding:10px 0;margin:-10px 0}.grp li>span{font-size:16px;font-weight:500;color:light-dark(#2f6b45,#8fc4a3)}
-footer{margin-top:88px;background:var(--deep);color:var(--on);padding:64px 0 48px}
-footer p{color:var(--onsoft);font-size:19px;margin:16px 0 28px}
+.grp li b{font-weight:600;font-size:18px}.grp li p{color:var(--soft);margin-top:2px}.grp li a{display:inline-block;padding:10px 0;margin:-10px 0}.grp li>span{font-size:16px;font-weight:500;color:#2f6b45}
+footer{margin-top:88px;background:var(--mist);color:var(--ink);padding:64px 0 48px}
+footer p{color:var(--soft);font-size:19px;margin:16px 0 28px}
 .links{display:flex;flex-wrap:wrap;gap:4px 28px;margin-top:36px}.links a{padding:10px 0;overflow-wrap:anywhere}
 @media(min-width:860px){
 .hero{grid-template-columns:1.08fr .92fr;gap:64px;align-items:center;padding-top:48px}.stage{align-self:end}
@@ -118,13 +114,13 @@ footer p{color:var(--onsoft);font-size:19px;margin:16px 0 28px}
 @media(prefers-reduced-motion:reduce){*{transition:none!important}html{scroll-behavior:auto}}
 </style></head><body>
 <svg width="0" height="0" style="position:absolute" aria-hidden="true"><symbol id="wa" viewBox="0 0 24 24"><path d="M12 2a10 10 0 0 0-8.6 15L2 22l5.200-1.400A10 10 0 1 0 12 2Zm0 18.200a8.200 8.200 0 0 1-4.200-1.200l-.3-.2-3.100.8.8-3-.2-.3A8.200 8.200 0 1 1 12 20.200Zm4.700-6.100c-.3-.1-1.500-.8-1.800-.8-.2-.1-.4-.1-.6.1l-.8 1c-.1.200-.3.200-.5.100a6.700 6.700 0 0 1-3.400-2.900c-.3-.4.300-.4.700-1.300.1-.2 0-.3 0-.5l-.8-1.900c-.2-.5-.4-.4-.6-.4h-.5a1 1 0 0 0-.7.300 3 3 0 0 0-.9 2.200c0 1.300.9 2.600 1.100 2.700.1.200 1.900 2.900 4.500 4 1.700.7 2.300.8 3.200.6.500-.1 1.500-.6 1.700-1.200.2-.6.200-1.100.2-1.200-.1-.2-.3-.2-.6-.4Z"/></symbol></svg>
-<header class="bar"><div class="w"><b><svg class="mark" viewBox="0 0 512 512" aria-hidden="true"><path d="M118 214 226 372 394 140" fill="none" stroke="#fff" stroke-width="66"/><circle cx="136" cy="128" r="36" fill="#e3bb3c"/></svg>Victor Okoye</b><a class="btn sm" data-wa href="https://wa.me/2349112511953"><svg aria-hidden="true"><use href="#wa"/></svg>WhatsApp</a></div></header>
+<header class="bar"><div class="w"><b><svg class="mark" viewBox="0 0 512 512" aria-hidden="true"><path d="M118 214 226 372 394 140" fill="none" stroke="#25573a" stroke-width="66"/><circle cx="136" cy="128" r="36" fill="#c9a227"/></svg>Victor Okoye</b><a class="btn sm" data-wa href="https://wa.me/2349112511953"><svg aria-hidden="true"><use href="#wa"/></svg>WhatsApp</a></div></header>
 <main><div class="top"><div class="w hero"><div>
 <h1>I learn how a business runs, then build the AI tools that run it.</h1>
 <p class="in">I'm an AI Automation Specialist in Lagos. If you sell on WhatsApp, I'll turn your crowded chats into one clear report every morning.</p>
-<a class="btn lt" data-wa href="https://wa.me/2349112511953"><svg aria-hidden="true"><use href="#wa"/></svg>Message me on WhatsApp</a>
+<a class="btn" data-wa href="https://wa.me/2349112511953"><svg aria-hidden="true"><use href="#wa"/></svg>Message me on WhatsApp</a>
 </div><div>
-<div class="stage"><svg class="rings" viewBox="0 0 900 900" aria-hidden="true"><circle cx="450" cy="450" r="210" stroke="#8fc4a3" opacity=".5"/><circle cx="450" cy="450" r="275" stroke="#c9bff5" opacity=".38"/><circle cx="450" cy="450" r="345" stroke="#e3bb3c" opacity=".38"/><circle cx="268" cy="345" r="7" fill="#8fc4a3" stroke="none"/><circle cx="689" cy="315" r="7" fill="#c9bff5" stroke="none"/><circle cx="749" cy="622" r="7" fill="#e3bb3c" stroke="none"/></svg><div class="tabs"><button type="button" id="t0" aria-pressed="false">Your chats</button><button type="button" id="t1" aria-pressed="true">Your morning report</button></div>
+<div class="stage"><svg class="rings" viewBox="0 0 900 900" aria-hidden="true"><circle cx="450" cy="450" r="210" stroke="#8fc4a3" opacity=".9"/><circle cx="450" cy="450" r="275" stroke="#4c8a62" opacity=".3"/><circle cx="450" cy="450" r="345" stroke="#e3bb3c" opacity=".38"/><circle cx="268" cy="345" r="7" fill="#8fc4a3" stroke="none"/><circle cx="689" cy="315" r="7" fill="#4c8a62" stroke="none"/><circle cx="749" cy="622" r="7" fill="#e3bb3c" stroke="none"/></svg><div class="tabs"><button type="button" id="t0" aria-pressed="false">Your chats</button><button type="button" id="t1" aria-pressed="true">Your morning report</button></div>
 <div class="ph"><div class="scr" id="s0" hidden><h2>Chats</h2><div id="chats"></div></div>
 <div class="scr" id="s1"><h2>Good morning</h2><div class="owe" id="owe" aria-live="polite"><b></b><span></span></div><div id="rows"></div></div></div></div>
 </div></div></div>
@@ -141,7 +137,7 @@ footer p{color:var(--onsoft);font-size:19px;margin:16px 0 28px}
 <h3>You follow up with one tap</h3><p>The message is already written. You press send, so nothing goes to a customer without you.</p></div></div>
 <div class="price"><div><div class="n">₦150,000</div><p>The price for shops that start by 30 June 2027. From 1 July 2027 it is ₦300,000.</p>
 <div class="split"><div><b>₦75,000</b>before I start</div><div><b>₦75,000</b>when it's working</div></div>
-<a class="btn lt" data-wa href="https://wa.me/2349112511953"><svg aria-hidden="true"><use href="#wa"/></svg>Ask about your shop</a></div>
+<a class="btn" data-wa href="https://wa.me/2349112511953"><svg aria-hidden="true"><use href="#wa"/></svg>Ask about your shop</a></div>
 <dl><dt>Not working in 14 days?</dt><dd>You don't pay the second half.</dd><dt>Help after it's set up</dt><dd>I train you and one staff member, fix problems for 30 days, then we count again.</dd><dt>Your orders stay yours</dt><dd>They live in your own Google account. I remove my access when you ask.</dd><dt>What I can't promise</dt><dd>More sales. A website, stock control, adverts and chatbots aren't part of this price.</dd></dl></div></section>
 
 <section id="work"><h2>What I've built</h2>
@@ -160,7 +156,7 @@ footer p{color:var(--onsoft);font-size:19px;margin:16px 0 28px}
 </div><div class="index"><h3 class="big">More of my work</h3><div class="grp"><h4>AI and automation</h4><ul><li><div><b>WhatsApp message inbox</b><p>Gathers new messages from my phone in one private list, so replies can be drafted from one place.</p></div><span>Live since 24 December 2026</span></li><li><div><b>Memory for AI agents</b><p>A small library my AI agents read before they work. Every fact keeps its source, and passwords are blocked from going in.</p></div><span>In use</span></li><li><div><b>A team of AI agents</b><p>One builds, one tests and one reviews. Nothing goes live until I approve it.</p></div><span>In use</span></li><li><div><b>Ghostwriter Studio</b><p>A free Claude skill for ghostwriters. It learns a client's voice and asks when a fact is missing. <a href="https://github.com/kvngkc/ghostwriting-business">Get it on GitHub</a></p></div><span>Free to use</span></li><li><div><b>LinkedIn writing workspace</b><p>Interviews me before it drafts a post, then waits for my approval.</p></div><span>Built for my own posts</span></li><li><div><b>LeadFlow</b><p>The base of a WhatsApp sales assistant: messages, contacts and leads.</p></div><span>Early version</span></li></ul></div><div class="grp"><h4>Business software</h4><ul><li><div><b>Optisource</b><p>Stock and sales software for optical suppliers, with several branches, low-stock alerts and a record of every change.</p></div><span>Built, not in use yet</span></li><li><div><b>McDaves admin</b><p>The private app where McDaves handles orders, products and customer emails.</p></div><span>Private</span></li><li><div><b>Business Health Scorecard</b><p>A short quiz that shows business owners which part of their work is slowing them down.</p></div><span>Demo</span></li><li><div><b>Struxel</b><p>A project tracker for engineering teams, with stages, tasks, roles and a log of changes.</p></div><span>Built, not in use yet</span></li><li><div><b>Can You Start-Up?</b><p>A game where you run a Nigerian business with ₦10 million and an AI marks your plans.</p></div><span>Built, not open yet</span></li><li><div><b>McDaves Academy</b><p>A learning platform with a six-week plan and assignments a mentor reviews.</p></div><span>Being built</span></li></ul></div><div class="grp"><h4>Tools for people who build</h4><ul><li><div><b>Save-My-Code</b><p>Checks AI-written apps for leaked passwords, open customer data and gaps against Nigeria's data protection law. <a href="https://github.com/kvngkc/save-my-code">See it on GitHub</a></p></div><span>Early version</span></li><li><div><b>Ship's Log</b><p>Free templates that keep a project's plans and decisions in one place. <a href="https://github.com/kvngkc/shipslog">See it on GitHub</a></p></div><span>Free to use</span></li></ul></div><div class="grp"><h4>Data</h4><ul><li><div><b>Embrody Data Challenge</b><p>Studied 1,530 shopping sessions and found that 38% of people who added to their cart never paid.</p></div><span>First place, April 2026</span></li><li><div><b>Hospital capacity board</b><p>A dashboard on 32 countries for the 10Alytics Global Hackathon 2026, using the event's made-up data. <a href="https://health-capacity-dashboard-jky4hf6jeyudygr6dovndj.streamlit.app/">Open the board</a></p></div><span>Live</span></li><li><div><b>Adidas sales</b><p>A dashboard and advice from $899.9 million of recorded sales.</p></div><span>Group course project</span></li><li><div><b>Cyclistic bike rides</b><p>Cleaned and compared 1,072,630 rides to see how members and casual riders differ.</p></div><span>Practice case study</span></li><li><div><b>Bellabeat fitness data</b><p>Turned 46,008 hourly activity records into a dashboard.</p></div><span>Practice case study</span></li></ul></div></div><p class="also">I have a B.Tech in Information Technology from FUTO.</p></section>
 </div></main>
 <footer id="contact"><div class="w"><h2>Where do your orders get lost?</h2><p>Send me what you sell and how you keep your orders now.</p>
-<a class="btn lt" data-wa href="https://wa.me/2349112511953"><svg aria-hidden="true"><use href="#wa"/></svg>Message me on WhatsApp</a>
+<a class="btn" data-wa href="https://wa.me/2349112511953"><svg aria-hidden="true"><use href="#wa"/></svg>Message me on WhatsApp</a>
 <div class="links"><a href="tel:+2349112511953">0911 251 1953</a><a href="mailto:victor.k.okoye@gmail.com">victor.k.okoye@gmail.com</a><a href="https://www.linkedin.com/in/victor-k-okoye">LinkedIn</a><a href="https://x.com/V_Kvngkc">X</a><a href="https://github.com/kvngkc">GitHub</a></div></div></footer>
 <script>{
 const $=i=>document.getElementById(i),t=encodeURIComponent("Hi Victor, I sell on WhatsApp and I'd like help with my orders. I sell: ");
