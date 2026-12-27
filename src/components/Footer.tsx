@@ -7,7 +7,7 @@ export default function Footer() {
         
         <div className="mb-4 md:mb-0">
           <span className="font-bold text-lg tracking-tight text-white block">Victor K. Okoye</span>
-          <span className="text-sm text-gray-500">Fractional Ops & AI Systems Engineer</span>
+          <span className="text-sm text-gray-500">AI Automation Specialist</span>
         </div>
 
         <div className="flex space-x-6 items-center">

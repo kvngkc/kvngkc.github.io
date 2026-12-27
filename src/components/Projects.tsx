@@ -3,42 +3,42 @@ import { ArrowUpRight, Database, LayoutTemplate, MessageSquare, Briefcase } from
 const projects = [
   {
     title: "LeadFlow AI",
-    role: "AI-powered Sales Operating System",
+    role: "Base for a WhatsApp sales assistant (early version)",
     icon: <MessageSquare size={20} className="text-accent" />,
-    problem: "Sales teams on WhatsApp lose leads due to manual tracking, missed follow-ups, and disconnected CRMs.",
-    approach: "Mapped the sales conversation lifecycle from initial contact to close, abstracting it into a strict state machine.",
-    solution: "Architected a WhatsApp-native AI Sales OS using Fastify and Drizzle ORM that automatically captures leads, injects context via RAG, and drives the conversation toward an objective.",
-    impact: "Stops revenue leakage by ensuring 100% follow-up rate and seamless CRM sync without manual data entry.",
-    tech: ["TypeScript", "Fastify", "PostgreSQL", "Drizzle ORM", "Redis", "LLM Integration"]
+    problem: "Shops that sell on WhatsApp can lose leads when follow-up depends on memory.",
+    approach: "Started with the records a sales assistant needs: customers, conversations, messages and leads.",
+    solution: "A server that receives WhatsApp messages and saves the customer, the conversation and the lead. The AI replies are planned, not built yet.",
+    impact: "Early version. No business is using it yet.",
+    tech: ["TypeScript", "Fastify", "PostgreSQL", "Drizzle ORM"]
   },
   {
     title: "Victor's LinkedIn Engine",
-    role: "Hard-Gated Content Funnel OS",
+    role: "Writing workspace for my own posts",
     icon: <LayoutTemplate size={20} className="text-accent" />,
-    problem: "Creating high-converting, authentic content consistently requires navigating context switching and AI 'hallucinations' that dilute brand voice.",
-    approach: "Built a 9-stage pipeline that forces human authenticity before allowing AI drafting, using Socratic interviews and 'Skeptical AI' challenges.",
-    solution: "A provider-agnostic LLM workspace with mid-session context retention, multi-identity tagging, and strict human-review gates before scheduling.",
-    impact: "Enables consistent, high-signal content generation tailored to specific audience funnels without sounding like a generic AI.",
+    problem: "AI drafts can sound generic, and they can make things up.",
+    approach: "A 9-stage process that interviews me first and questions weak ideas before anything is drafted.",
+    solution: "A workspace that can use different AI models, keeps context during a session, and needs my approval before a post is scheduled.",
+    impact: "Built for my own posts. I haven't measured its effect.",
     tech: ["React", "LLM APIs (Anthropic/Gemini)", "Publora API", "Context Engineering"]
   },
   {
     title: "McDaves Company Brain",
-    role: "B2B/B2C Institutional Operating System",
+    role: "Shared knowledge base for McDaves Opticals",
     icon: <Database size={20} className="text-accent" />,
-    problem: "Scaling optical supply chains break when inventory, transactions, and SOPs exist across disparate ledgers and staff memory.",
-    approach: "Categorized all operations into a strict epistemic taxonomy (Facts, Policies, SOPs) and mapped the physical supply chain to digital states.",
-    solution: "Engineered a centralized intelligence dashboard and version-controlled knowledge repository using Next.js App Router and Supabase.",
-    impact: "Eliminated stockouts by enforcing strict transaction integrity across multiple locations.",
+    problem: "Prices, decisions and ways of working were spread across chats, files and memory.",
+    approach: "Sorted what the business knows into facts, policies and procedures, each kept with its source.",
+    solution: "A knowledge base with a full history of changes, which AI agents read before they work, plus a private admin app for orders and products.",
+    impact: "In use at McDaves, where I run technology and data. It doesn't manage stock.",
     tech: ["Next.js", "Supabase", "React", "PostgreSQL", "Knowledge Architecture"]
   },
   {
     title: "Struxel",
-    role: "Engineering Project Management",
+    role: "Project tracker for engineering teams",
     icon: <Briefcase size={20} className="text-accent" />,
-    problem: "Engineering workforces struggle with disconnected tasks, lack of visibility across project stages, and unoptimized resource allocation.",
-    approach: "Designed a centralized hub that connects the workforce directly to project lifecycles.",
-    solution: "Built a robust project management application to streamline operations, task assignments, and workforce tracking.",
-    impact: "Increased operational visibility and streamlined team workflows for engineering managers.",
+    problem: "It's hard to see how an engineering project is going when its tasks live in different places.",
+    approach: "Put projects, stages, tasks and people in one place.",
+    solution: "A web app with projects, stages, tasks, roles and a log of changes.",
+    impact: "Built. No team is using it yet.",
     tech: ["React", "TypeScript", "Vite", "Tailwind CSS"]
   }
 ];
@@ -47,9 +47,9 @@ export default function Projects() {
   return (
     <section id="systems" className="py-24 px-6 max-w-5xl mx-auto">
       <div className="mb-16">
-        <h2 className="text-3xl font-bold mb-4">Systems & Engines</h2>
+        <h2 className="text-3xl font-bold mb-4">What I've Built</h2>
         <p className="text-gray-400 max-w-2xl text-lg">
-          A selection of full-stack systems I've built to automate operations and eliminate manual bottlenecks.
+          Systems I've built, with where each one stands today.
         </p>
       </div>
 
@@ -73,7 +73,7 @@ export default function Projects() {
               <div><strong className="text-white">The Problem:</strong> {project.problem}</div>
               <div><strong className="text-white">The Approach:</strong> {project.approach}</div>
               <div><strong className="text-white">The Solution:</strong> {project.solution}</div>
-              <div><strong className="text-white">The Impact:</strong> {project.impact}</div>
+              <div><strong className="text-white">Where it stands:</strong> {project.impact}</div>
             </div>
 
             <div className="flex flex-wrap gap-2">

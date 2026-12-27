@@ -26,7 +26,7 @@ export default function About() {
           <p className="text-white font-medium mt-8">That's where I come in.</p>
           
           <p>
-            I build custom software systems, internal tools, AI workflows, and automation that fit how a business actually operates. I start with the workflow, not the technology. I map how information, people, money, inventory, and decisions move through the business, then turn those processes into reliable digital systems.
+            I build custom software systems, internal tools, AI workflows, and automation that fit how a business actually operates. I start with the workflow, not the technology. I map how information, people, money, inventory, and decisions move through the business, then turn those processes into software.
           </p>
 
           <div className="bg-background border border-border p-6 rounded-lg mt-8">
