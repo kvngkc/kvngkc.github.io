@@ -1,10 +1,10 @@
 import { StrictMode } from 'react'
 import { createRoot } from 'react-dom/client'
 import './index.css'
-import App from './App.tsx'
+import ScorecardApp from './Victor Linkedin/ScorecardApp'
 
 createRoot(document.getElementById('root')!).render(
   <StrictMode>
-    <App />
+    <ScorecardApp />
   </StrictMode>,
 )
