@@ -5,7 +5,7 @@ export default function Services() {
         <div className="text-center mb-16">
           <h2 className="text-3xl font-bold mb-4">How I Work</h2>
           <p className="text-gray-400 text-lg max-w-2xl mx-auto">
-            I work with growing businesses that have outgrown spreadsheets and disconnected tools, but don't need a massive enterprise implementation.
+            This is for growing businesses that have outgrown spreadsheets and disconnected tools, but don't need a massive enterprise implementation.
           </p>
         </div>
 
@@ -16,7 +16,7 @@ export default function Services() {
             <div className="mb-4 text-gray-500 font-mono text-sm">Step 01</div>
             <h3 className="text-xl font-bold text-white mb-2">The Playbook</h3>
             <p className="text-gray-400 text-sm mb-6 flex-grow">
-              Start diagnosing your own bottlenecks. Take the interactive 5-minute health scorecard to identify where your business is bleeding time and how to patch it.
+              Start diagnosing your own bottlenecks. Take the interactive 10-minute health scorecard to identify where your business is bleeding time and how to patch it.
             </p>
             <a href="/scorecard" className="w-full block text-center py-2 bg-card border border-border rounded text-sm font-medium hover:bg-gray-800 transition-colors text-gray-300">
               Take the Free Scorecard
@@ -29,11 +29,11 @@ export default function Services() {
             <div className="mb-4 text-accent font-mono text-sm">Step 02</div>
             <h3 className="text-xl font-bold text-white mb-2">Operational Quickstart</h3>
             <p className="text-gray-400 text-sm mb-6 flex-grow">
-              A fixed-scope, fast-turnaround intervention to automate one high-friction workflow and prove immediate ROI.
+              A fixed-scope job that automates one slow workflow. We count before and after, so you can see whether it worked.
             </p>
-            <button className="w-full py-2 bg-accent text-black rounded text-sm font-bold hover:bg-accent-hover transition-colors">
+            <a href="mailto:victor.k.okoye@gmail.com?subject=Quickstart" className="w-full py-2 bg-accent text-black text-center rounded text-sm font-bold hover:bg-accent-hover transition-colors block">
               Apply for Quickstart
-            </button>
+            </a>
           </div>
 
           {/* Step 3 */}
